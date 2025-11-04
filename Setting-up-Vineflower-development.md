@@ -1,3 +1,5 @@
+## **This page is archived, see the up-to-date version at https://vineflower.org/development/**
+
 ## Setting up Vineflower development
 
 Want to set up an environment to compile and test Vineflower? This document has instructions on the best way to set up your environment to it easy to develop and test your changes.
